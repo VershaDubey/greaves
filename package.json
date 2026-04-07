@@ -2,7 +2,7 @@
   "name": "bolna_ai_node_custom",
   "version": "1.0.0",
   "description": "on the basis of user response model hit the apis",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
