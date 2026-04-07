@@ -120,6 +120,7 @@ router.post("/", async (req, res) => {
 
     // ✅ Only validate SF_INSTANCE_URL — SF_ACCESS_TOKEN is now set dynamically above
     // ❌ REMOVED: The old static SF_ACCESS_TOKEN check that was blocking requests
+    
     const rawSfInstanceUrl = (process.env.SF_INSTANCE_URL || "").trim();
     if (!rawSfInstanceUrl) {
       return res.status(500).json({
